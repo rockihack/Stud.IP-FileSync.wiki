@@ -4,7 +4,31 @@ Die Stud.IP-FileSync Application läd alle Dokumente Ihrer Stud.IP Veranstaltung
 ## Erste Schritte
 Starten Sie die Stud.IP-FileSync Application und klicken Sie auf "Sync".
 Wenn Sie sich noch nicht eingeloggt haben, werden Sie zum Login weitergeleitet.
-Es erscheint eine kurze Beschreibung des Loginvorgangs, mit einem Klick auf "Weiter" wird die Stud.IP Login-Seite geladen. Melden Sie sich nun mit Ihren Accountdaten an und bestätigen Sie den Zugriff auf Ihre Veranstaltungen,
-danach werden Sie automatisch zum Setup weitergeleitet. Für eine ausführliche Beschreibung lesen Sie den Abschnitt "Einstellungen".
+Es erscheint eine kurze Beschreibung des Loginvorgangs, mit einem Klick auf "Weiter" wird die Stud.IP Login-Seite geladen.
+Melden Sie sich nun mit Ihren Accountdaten an und bestätigen Sie den Zugriff auf Ihre Veranstaltungen,
+danach werden Sie automatisch zum Setup weitergeleitet.
+Für eine ausführliche Beschreibung lesen Sie den Abschnitt "Einstellungen".
+Nach der Einrichtung klicken Sie erneut auf "Sync", um das Herunterladen zu starten.
 
 ## Einstellungen
+1) Ziel Ordner: Alle Dokumente werden in diesem Ordner gespeichert. Am besten erstellen Sie einen neuen Ordner z.B. "FileSync".
+
+2) Ordnerstruktur: Diese Einstellung gibt an welche Struktur beim Erstellen der Veranstaltungsordner benutzt werden soll. Sie können eine vordefinierte Struktur wählen oder Ihre eigene eintragen.
+
++ **Vorlesung und Übung zusammenführen:** Es wird versucht Vorlesungen und Übungen anhand ihres Namens in einem gemeinsamen Veranstaltungsordner mit dem Namen der Vorlesung zu speichern. In diesem Ordner wird für jeden Veranstaltungstyp ein Unterordner erstellt ("vorlesung", "uebung", usw.). Sollte dies nicht möglich sein, werden die Veranstaltungen einzeln gespeichert.
+
+_Beispiel: SoSe 2015/Analysis A/vorlesung und SoSe 2015/Analysis A/uebung_
+
++ **Alle Veranstaltungen einzeln:** Jede Veranstaltung (Vorlesung, Übung usw.) wird in einem eigenem Veranstaltungsordner gespeichert.
+
+_Beispiel: SoSe 2015/Analysis A und SoSe 2015/Übung: Analysis A_
+
++ **Materialsammlung:** Veranstaltungen werden nach ihrem Namen, dem jeweiligen Semester und dem Typ sortiert.
+
+_Beispiel: Analysis A/15ss/vorlesung und Analysis A/15ss/uebung_
+
+3) Semester: Sie können auswählen, ob nur die Dokumente des aktuellen Semesters oder aller über Stud.IP sichtbaren Semester heruntergeladen werden sollen.
+
+4) Geänderte Dateien: Werden Dateien in Stud.IP geändert / aktualisiert kann die alte Version durch die neue ersetzt oder umbenannt werden. Die aktuellste Version trägt immer den ursprünglichen Namen. Alte Versionen werden durch eine fortlaufende Nummerierung gekennzeichnet.
+
+5) Leerzeichen ersetzen: Es können automatisch in Datei- und Ordnernamen auftretende Leerzeichen durch einen Binde- oder Unterstrich ersetzt werden. Diese Option soll den Zugriff über die Konsole vereinfachen.

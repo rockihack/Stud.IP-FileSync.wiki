@@ -1,5 +1,6 @@
 ## Beschreibung
 Die Stud.IP-FileSync Application läd alle Dokumente Ihrer Stud.IP Veranstaltungen in einen Ordner auf Ihrem Computer herunter, dabei bleibt die Ordnerstruktur der Veranstaltungen erhalten.
+___
 
 ## Erste Schritte
 Starten Sie die Stud.IP-FileSync Application und klicken Sie auf "Sync".
@@ -9,11 +10,12 @@ Melden Sie sich nun mit Ihren Accountdaten an und bestätigen Sie den Zugriff au
 danach werden Sie automatisch zum Setup weitergeleitet.
 Für eine ausführliche Beschreibung lesen Sie den Abschnitt "Einstellungen".
 Nach der Einrichtung klicken Sie erneut auf "Sync", um das Herunterladen zu starten.
+___
 
 ## Einstellungen
 1) **Ziel Ordner:** Alle Dokumente werden in diesem Ordner gespeichert. Am besten erstellen Sie einen neuen Ordner z.B. "FileSync".
 
-2) Ordnerstruktur: Diese Einstellung gibt an welche Struktur beim Erstellen der Veranstaltungsordner benutzt werden soll. Sie können eine vordefinierte Struktur wählen oder Ihre eigene eintragen.
+2) **Ordnerstruktur:** Diese Einstellung gibt an welche Struktur beim Erstellen der Veranstaltungsordner benutzt werden soll. Sie können eine vordefinierte Struktur wählen oder Ihre eigene eintragen.
 
 + _Vorlesung und Übung zusammenführen:_ Es wird versucht Vorlesungen und Übungen anhand ihres Namens in einem gemeinsamen Veranstaltungsordner mit dem Namen der Vorlesung zu speichern. In diesem Ordner wird für jeden Veranstaltungstyp ein Unterordner erstellt ("vorlesung", "uebung", usw.). Sollte dies nicht möglich sein, werden die Veranstaltungen einzeln gespeichert.
 

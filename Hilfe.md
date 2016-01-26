@@ -13,7 +13,7 @@ Nach der Einrichtung klicken Sie erneut auf "Sync", um das Herunterladen zu star
 ___
 
 ## Sync
-Die Synchronisation läuft in zwei Schritten ab. Zuerst wird nach neuen und geänderten Dokumenten gesucht und diese Informationen in einer lokalen Datei gespeichert. Danach beginnt das Herunterladen.
+Die Synchronisation läuft in zwei Schritten ab. Zuerst wird nach neuen und geänderten Dokumenten gesucht und diese Informationen werden in einer lokalen Datei gespeichert. Danach beginnt das Herunterladen.
 
 Möchten Sie die Aktualisierung bzw. das Herunterladen abbrechen, können Sie die Application einfach beenden.
 Beim Herunterladen werden aktive Downloads zuerst abgeschlossen.
@@ -41,3 +41,8 @@ _Beispiel: Analysis A/15ss/vorlesung und Analysis A/15ss/uebung_
 4) **Geänderte Dateien:** Werden Dateien in Stud.IP geändert / aktualisiert kann die alte Version durch die neue ersetzt oder umbenannt werden. Die aktuellste Version trägt immer den ursprünglichen Namen. Alte Versionen werden durch eine fortlaufende Nummerierung gekennzeichnet.
 
 5) **Leerzeichen ersetzen:** Es können automatisch in Datei- und Ordnernamen auftretende Leerzeichen durch einen Binde- oder Unterstrich ersetzt werden. Diese Option soll den Zugriff über die Konsole vereinfachen.
+___
+
+## Deinstallieren / Einstellungen löschen
+Die Stud.IP-FileSync Application legt einen (versteckten) Ordner _.studip-sync_ in Ihrem Benutzerverzeichnis an.
+Dieser Ordner enthält alle Einstellungen und Logininformationen (OAuth-Token). Ihr Passwort wird **nicht** gespeichert.

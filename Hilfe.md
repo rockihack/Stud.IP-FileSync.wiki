@@ -12,6 +12,13 @@ Für eine ausführliche Beschreibung lesen Sie den Abschnitt "Einstellungen".
 Nach der Einrichtung klicken Sie erneut auf "Sync", um das Herunterladen zu starten.
 ___
 
+## Sync
+Die Synchronisation läuft in zwei Schritten ab. Zuerst wird nach neuen und geänderten Dokumenten gesucht und diese Informationen in einer lokalen Datei gespeichert. Danach beginnt das Herunterladen.
+
+Möchten Sie die Aktualisierung bzw. das Herunterladen abbrechen, können Sie die Application einfach beenden.
+Beim Herunterladen werden aktive Downloads zuerst abgeschlossen.
+___
+
 ## Einstellungen
 1) **Ziel Ordner:** Alle Dokumente werden in diesem Ordner gespeichert. Am besten erstellen Sie einen neuen Ordner z.B. "FileSync".
 
